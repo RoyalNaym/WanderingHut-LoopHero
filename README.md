@@ -29,8 +29,6 @@ If you already have [**CustomCardMod**](https://github.com/RoyalNaym/CustomCardM
 
 If you do not have CustomCardMod yet, you can grab the combined bundle (`CustomCardMod-with-WanderingHut-v1.1.zip`) directly from the [CustomCardMod Releases](https://github.com/RoyalNaym/CustomCardMod-LoopHero/releases) page after installing its prerequisites.
 
-> Using CustomCardMod `v1.0`? Download the `v1.0` release instead (it uses `Assets\CustomCard\packs\wandering_hut\`).
-
 ### Uninstall
 
 Delete `<Loop Hero>\Assets\naym.loophero.customcard\packs\wandering_hut\`. Your save files stay untouched.
