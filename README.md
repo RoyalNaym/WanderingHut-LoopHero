@@ -1,6 +1,6 @@
 # Wandering Hut
 
-A content pack for **Loop Hero** (using [**CustomCardMod**](https://github.com/RoyalNaym/CustomCardMod-LoopHero)), created by **Naym** (`v1.0`).
+A content pack for **Loop Hero** (using [**CustomCardMod**](https://github.com/RoyalNaym/CustomCardMod-LoopHero)), created by **Naym** (`v1.1`).
 
 ***
 
@@ -23,12 +23,14 @@ A content pack for **Loop Hero** (using [**CustomCardMod**](https://github.com/R
 
 If you already have [**CustomCardMod**](https://github.com/RoyalNaym/CustomCardMod-LoopHero) installed:
 
-1. Download `WanderingHut-v1.0.zip` from the [GitHub Releases](https://github.com/RoyalNaym/WanderingHut-LoopHero/releases) page.
-2. Extract the zip directly into your `<Loop Hero>` folder (next to `Loop Hero.exe`). This creates `Assets\CustomCard\packs\wandering_hut\`.
+1. Download `WanderingHut-v1.1.zip` from the [GitHub Releases](https://github.com/RoyalNaym/WanderingHut-LoopHero/releases) page.
+2. Extract the zip directly into your `<Loop Hero>` folder (next to `Loop Hero.exe`). This creates `Assets\naym.loophero.customcard\packs\wandering_hut\`.
 3. Launch Loop Hero. You can toggle the pack on or off anytime from the **PACKS** button in the Deck Building Menu.
 
-If you do not have CustomCardMod yet, you can grab the combined bundle (`CustomCardMod-with-WanderingHut-v1.0.zip`) directly from the [CustomCardMod Releases](https://github.com/RoyalNaym/CustomCardMod-LoopHero/releases) page after installing its prerequisites.
+If you do not have CustomCardMod yet, you can grab the combined bundle (`CustomCardMod-with-WanderingHut-v1.1.zip`) directly from the [CustomCardMod Releases](https://github.com/RoyalNaym/CustomCardMod-LoopHero/releases) page after installing its prerequisites.
+
+> Using CustomCardMod `v1.0`? Download the `v1.0` release instead (it uses `Assets\CustomCard\packs\wandering_hut\`).
 
 ### Uninstall
 
-Delete `<Loop Hero>\Assets\CustomCard\packs\wandering_hut\`. Your save files stay untouched.
+Delete `<Loop Hero>\Assets\naym.loophero.customcard\packs\wandering_hut\`. Your save files stay untouched.
