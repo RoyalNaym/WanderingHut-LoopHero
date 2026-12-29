@@ -21,7 +21,7 @@
     "sprites": {
         "map_icon": "crone_map.png",
         "idle": "crone_idle.png",
-        "attack": "crone_attack.png",
+        "attack": "crone_idle.png",
         "death": "crone_death.png"
     },
     "description": "An ancient forest recluse who rides out of her wandering dwelling in a heavy wooden mortar, broom in hand and pale moss clinging to her shoulders. Unlike the restless structure she inhabits, the hag has no quarrel with the quiet emptiness of the world, nor any urge to fight travelers herself. Instead, she leaves every meeting on the road to a turn of her painted plate: cellar clutter for a guest on one side, or the hut's appetite on the other.",
