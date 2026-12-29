@@ -1,0 +1,9 @@
+{
+    "key": "CRONE_HEADS",
+    "portrait": "crone_portrait_heads.png",
+    "frames": 1,
+    "fps": 6.0,
+    "origin_x": 0,
+    "origin_y": 0,
+    "talk_sound": "snd_talk_7"
+}

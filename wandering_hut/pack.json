@@ -1,0 +1,8 @@
+{
+    "name": "Wandering Hut",
+    "author": "Naym",
+    "version": "1.0",
+    "description": "Adds the Wandering Hut card, the Hag, and the Roused Hut.",
+    "icon": "wandering_hut_face.png",
+    "enabled": true
+}

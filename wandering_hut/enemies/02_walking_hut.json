@@ -1,0 +1,78 @@
+{
+    "key": "WalkingHut",
+    "name": "Roused Hut",
+    "types": ["tree", "thing", "artificial"],
+    "stats": {
+        "hp": 52,
+        "damage": 12,
+        "defense": 2.5,
+        "attack_speed": 0.40,
+        "evasion": 0,
+        "regen": 0,
+        "crit_chance": 0,
+        "crit_damage": 1.5,
+        "crit_gain_per_hit": 0.10,
+        "crit_splash_ratio": 0.30,
+        "crit_splash_on_evade": true,
+        "xp": 45
+    },
+    "loot": {
+        "item_chance": 80,
+        "min_items": 3,
+        "max_items": 5,
+        "bonus_level": 2,
+        "tier": 5
+    },
+    "center_when_solo": true,
+    "traits": [
+        { "trait": "thickhide", "min_chapter": 1, "value": 0.20 },
+        { "trait": "thorny", "min_chapter": 2 },
+        { "trait": "impenetrable", "min_chapter": 3, "reduction": 0.20 },
+        { "trait": "deathrow", "min_chapter": 4 }
+    ],
+    "custom_skill": {
+        "text": "^Heavy Slam^#Each hit taken increases crit. chance (+10%), resetting on a crit swing. Critical hits deal 150% damage and deal 30% of that damage to all other units on the hero's side.",
+        "icon": 31,
+        "min_chapter": 1
+    },
+    "sprites": {
+        "map_icon": "walking_hut_map.png",
+        "map_icon_frames": 2,
+        "appear": "walking_hut_appear.png",
+        "appear_frames": 3,
+        "appear_drop_px": 56,
+        "appear_fall_ticks": 16,
+        "appear_land_ticks": 10,
+        "idle": "walking_hut_idle.png",
+        "idle_frames": 1,
+        "charge": "walking_hut_charge.png",
+        "charge_frames": 1,
+        "attack": "walking_hut_attack.png",
+        "attack_frames": 4,
+        "attack_alt": "walking_hut_attack2.png",
+        "attack_alt_frames": 4,
+        "attack_alt_on_crit": true,
+        "hurt": "walking_hut_hurt.png",
+        "hurt_frames": 4,
+        "death": "walking_hut_death.png",
+        "death_frames": 5,
+        "origin_x": 10,
+        "origin_y": 0,
+        "encyclo_icon_offset_x": 8,
+        "encyclo_icon_offset_y": 18
+    },
+    "sounds": {
+        "appear": "snd_build_rock_LARGE",
+        "attack": "snd_attack_garpia",
+        "attack_alt": "snd_build_rock_LARGE",
+        "hurt": "snd_hero_chest_punch2",
+        "death": "snd_OMEGA_death_short"
+    },
+    "description": "A wandering hut stripped of its quiet disguise and driven to hunt. When roused, its knotted root-legs haul the whole timber frame into the air to drop its weight onto whatever blocked the road, splintering ground and bone alike. Thick logs bound tight with mycelium make it slow on its feet, yet stubbornly hard to bring down.",
+    "lore": [
+        "^Hush, little stray, keep your eyes on the track,#If a cabin stands warm where the timber grows black.#With thatch of wild wheat and a glow at the pane,#It wasn't there morning, won't stay till the rain.#Look down at the sill where the gnarled claws dig deep,#For a house that can walk does not settle to sleep.#So stay in your cradle, don't stray from the door,#Or a cabin on stilts shall come knocking for more.^#- An old borderland lullaby"
+    ],
+    "encyclopedia_section": "common",
+    "encyclopedia_initial_articles": 0,
+    "encyclopedia_unlocked": false
+}

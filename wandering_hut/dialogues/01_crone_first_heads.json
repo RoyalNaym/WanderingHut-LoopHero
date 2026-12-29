@@ -1,0 +1,35 @@
+{
+    "key": "crone_first_heads",
+    "title": "First Encounter (Claw)",
+    "speakers": ["H", "-CRONE_IDLE", "-CRONE_HOIST", "-CRONE_HEADS"],
+    "lines": [
+        { "speaker": 0, "text": "A house on bird legs...#I remember old warnings about these.#Something about minding your#manners at the doorstep." },
+        { "speaker": 1, "text": "Gyah gyah gyah!#Well, look who still has a memory." },
+        { "speaker": 1, "text": "Most things shuffling down this road#can barely remember their own teeth." },
+        { "speaker": 0, "text": "If you remember the old world,#maybe you can help me.#I'm trying to piece it back together,#and there's a camp nearby..." },
+        { "speaker": 1, "text": "Piece it back together?#With villages and bailiffs?#And tax collectors knocking#every autumn?!" },
+        { "speaker": 1, "text": "No thank you, dearie.#Took me centuries to find#peace and quiet." },
+        { "speaker": 1, "text": "The end of the world#finally delivered it." },
+        { "speaker": 0, "text": "I'm starting to think I'm the#only one left who actually#misses civilization." },
+        { "speaker": 1, "text": "Oh, don't fret. My house misses it too.#Used to be plenty of stray cattle#and careless wanderers out there." },
+        { "speaker": 1, "text": "Now the poor thing wanders#on an empty stomach,#searching for prey that#isn't there anymore." },
+        { "speaker": 1, "text": "Until you wandered right up#to the doorstep, anyway." },
+        { "speaker": 2, "text": "Still, old customs#are old customs!" },
+        { "speaker": 2, "text": "I stopped judging#strangers myself#ages ago." },
+        { "speaker": 2, "text": "I let this old plate#settle it instead.#Watch close now..." },
+        { "speaker": 3, "text": "..." },
+        { "speaker": 0, "text": "A chicken foot.#I take it that's not#the hospitable side?" },
+        { "speaker": 3, "text": "Gyah gyah gyah!#Not even close, dearie.#Means the house gets#its way today." },
+        { "speaker": 3, "text": "Don't take it personally.#The poor thing is#positively starving." }
+    ],
+    "trigger": {
+        "type": "manual",
+        "once": true
+    },
+    "also_unlock_dialogues": ["crone_first_tails"],
+    "encyclopedia": {
+        "enemy": "Crone",
+        "slot": "encounter",
+        "unlocked": false
+    }
+}

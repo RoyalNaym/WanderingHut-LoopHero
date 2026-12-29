@@ -1,0 +1,54 @@
+{
+    "key": "Crone",
+    "name": "Hag",
+    "types": ["living", "soul"],
+    "bystander": true,
+    "stats": {
+        "hp": 1,
+        "damage": 0.5,
+        "defense": 0,
+        "attack_speed": 0.0,
+        "xp": 1
+    },
+    "loot": {
+        "item_chance": 0,
+        "min_items": 0,
+        "max_items": 0,
+        "bonus_level": 0,
+        "tier": 1
+    },
+    "traits": [],
+    "sprites": {
+        "map_icon": "crone_map.png",
+        "idle": "crone_idle.png",
+        "attack": "crone_attack.png",
+        "death": "crone_death.png"
+    },
+    "description": "An ancient forest recluse who rides out of her wandering dwelling in a heavy wooden mortar, broom in hand and pale moss clinging to her shoulders. Unlike the restless structure she inhabits, the hag has no quarrel with the quiet emptiness of the world, nor any urge to fight travelers herself. Instead, she leaves every meeting on the road to a turn of her painted plate: cellar clutter for a guest on one side, or the hut's appetite on the other.",
+    "lore": [
+        "^Entry 41: Assessed timber dwelling, North Parish. Dwelling relocated overnight across the river into East Parish. Walked six miles; filed transfer paperwork.#Entry 42: Dwelling now perched atop an unmapped ridge. Resident attempted to turn me away with a painted plate showing a bird's claw. Reminded her that royal arrears are not subject to games of chance, nor petty superstitions.#Entry 43: House attempted to step on my person. Informed resident that assaulting an officer of the Crown carries a forty-silver surcharge.#Collected three copper coins, two jars of pickled fern, and one very grudging thumbprint. Account settled.^#- From the ledger of Assessor Neymo, Third District",
+        "^Old Matvey swore he was the luckiest fool alive when that crooked hut stepped right onto the salt road ahead of him. Says the hag turned her plate to the loaf, cackled once, and rolled three stout chests out from under the porch.#He spent half the night at the Red Turnip buying rounds on credit, bragging he wouldn't have to lift a scythe again till winter.#Didn't show up for work the next morning. When we forced his bolt, two chests sat open full of tarnished candlesticks and moth-eaten wool. The third one was shut tight in the middle of the floorboards, with Matvey's boots sticking out from under the lid.^#- A village rumor",
+        "^Most travelers assume the old woman commands her wandering house as a drover commands an ox. And yet, having watched one from downwind for three days, I am no longer certain.#Pale fungal threads run cleanly from the floorboards up the rim of her mortar and into the weave of her shawl; when her scarf slipped, I saw the same white strands knit straight beneath her collar. More baffling of all, the leaves tied into her broom flushed dry autumn red the instant the cabin woke to paw at a poor goblin intruder.#I suspect that whatever bargain kept her alive out there for centuries, the woods did not grant it for free.^#- From the field notes of an unnamed herbalist"
+    ],
+    "encyclopedia_section": "common",
+    "encyclopedia_initial_articles": 0,
+    "encyclopedia_unlocked": false,
+    "encyclopedia_unlock_on_encounter": true,
+    "coin_flip_encounter": {
+        "heads_chance": 0.5,
+        "first_heads_dialogue": "crone_first_heads",
+        "first_tails_dialogue": "crone_first_tails",
+        "after_first_dialogue": "hag_after_first",
+        "skip_repeat_dialogue": true,
+        "bystander_hoist_sprite": "crone_hoist.png",
+        "bystander_heads_sprite": "crone_heads.png",
+        "bystander_tails_sprite": "crone_tails.png",
+        "heads_enemy_key": "WalkingHut",
+        "heads_destroy_tile_card_key": "WanderingHut",
+        "tails_enemy_id": 7,
+        "tails_count": 3,
+        "tails_alt_enemy_id": 22,
+        "tails_alt_chance": 0.12,
+        "tails_alt_chance_ch4": 0.20
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "key": "hag_after_first",
+    "title": "After First Encounter",
+    "speakers": ["H", "-EMPTY"],
+    "lines": [
+        { "speaker": 0, "text": "She really didn't want the old world back, did she? Not even a little.#I hadn't considered that someone might actually be this glad to see it gone." },
+        { "speaker": 0, "text": "Then again, if restoring civilization also means bringing back tax collectors..." },
+        { "speaker": 0, "text": "...maybe I can see where she was coming from." }
+    ],
+    "trigger": {
+        "type": "manual",
+        "once": true
+    },
+    "encyclopedia": {
+        "enemy": "Crone",
+        "slot": "alt_encounter",
+        "unlocked": false
+    }
+}

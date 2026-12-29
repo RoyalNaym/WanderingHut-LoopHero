@@ -1,0 +1,9 @@
+{
+    "key": "CRONE_HOIST",
+    "portrait": "crone_portrait_hoist.png",
+    "frames": 1,
+    "fps": 6.0,
+    "origin_x": 0,
+    "origin_y": 0,
+    "talk_sound": "snd_talk_7"
+}

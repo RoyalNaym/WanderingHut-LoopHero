@@ -1,0 +1,43 @@
+{
+    "key": "WanderingHut",
+    "category": "special",
+    "deck_weight": 3,
+    "name": "Wandering Hut",
+    "flavor": "A crooked cabin that refuses to stay put. It paces the empty land, clawing for feeding grounds long gone.",
+    "effects_text": [
+        "• Moves to an adjacent tile each day.",
+        "• On a road, the Hag flips her painted plate.",
+        "• Bread: 3 Chests. Claw: fight the Hut.",
+        "• Hag returns 4 days after Bread."
+    ],
+    "placement": {
+        "rule": "landscape",
+        "sound": "rock"
+    },
+    "sprites": {
+        "face": "wandering_hut_face.png",
+        "land": "wandering_hut_land.png",
+        "land_frames": 4,
+        "land_anim_on_wander": true,
+        "road_normal": "wandering_hut_road_6frames.png"
+    },
+    "effects": {
+        "wander_daily": {
+            "include_diagonals": false,
+            "allow_road": true,
+            "allow_empty": true,
+            "allow_occupied": true,
+            "restore_on_leave": true,
+            "restore_on_oblivion": true
+        },
+        "wander_occupant": {
+            "enemy_key": "Crone",
+            "replenish_days": 4,
+            "ready_on_place": true
+        }
+    },
+    "lore": [
+        "Folk tales usually speak of chicken-legged cabins, though anyone brave enough to look closely would find no feathers or bone. A wandering hut is a grown construct, coaxed slowly out of the earth: knotted roots braided into clawed legs, a roof thatched from wild wheat, and timber walls bound together from within by pale threads of mycelium. Whether ancient hermits cultivated them to escape noisy neighbors and land taxes, or simply moved into whatever the wilds grew, nobody can say for certain.#Now that the old wilderness has been reduced to scattered scraps, the huts can no longer settle in one place. Driven by a restless hunger for richer soil and stray prey, a wandering hut hauls its roots up day after day, stepping across meadow, stone, and road alike. Travelers who cross paths with one on the road are advised to stay polite, and to watch very closely which side of the plate its tenant turns toward them."
+    ],
+    "encyclopedia_initial_articles": 0
+}
